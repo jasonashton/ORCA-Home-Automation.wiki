@@ -1,0 +1,1 @@
+1. On Ubuntu, run `sudo apt-get update` and `sudo apt-get install lamp-server^` (**L**inux **A**pache **MySQL** **P**HP)
