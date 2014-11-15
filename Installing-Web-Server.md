@@ -1,3 +1,3 @@
 1. On Ubuntu, run `sudo apt-get update` and `sudo apt-get install lamp-server^` (Linux, Apache, MySQL, and PHP)  
-2. Your files are located in `/var/www/html` In order to work on them in the git directory, I ran 
-`ln -s /var/www/html /home/USER/Documents/HomeAutomationProject/website`
+2. HTML files are located in: `/var/www/html`. In order to make updating easier, I made the update_apache script, which overwrites everything in `/var/www/html` with what is in the git folder
+3. Install phpmyadmin using `sudo apt-get install phpmyadmin`. Then run `sudo nano /etc/apache2/apache2.conf` and add the line `Include /etc/phpmyadmin/apache.conf` to the bottom. Restart with `sudo service apache2 restart`
