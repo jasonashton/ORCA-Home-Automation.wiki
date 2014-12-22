@@ -3,4 +3,6 @@ To work with the ESP8266-01, here are the steps I had to take:
 2. Properly heatsink the LM317, because otherwise it WILL OVERHEAT. I am currently using two alligator clips and a 12v fan for testing  
 3. Open putty at 9600 Serial. Enter command and then ctrl-j. Another option is to use the arduino serial monitor, make sure to put on Both NL & CR (new line and carriage return)  
 4. We're going to put lua on this board to make it easier. Download the [firmware](https://github.com/nodemcu/nodemcu-firmware) and the [flasher](https://github.com/nodemcu/nodemcu-flasher). Unfortunately this is a windows tool. You may get this to work in WINE.  
-5. To work with lua, you enter commands line by line. Here are some [examples](https://github.com/nodemcu/nodemcu-firmware/blob/master/README.md), and the [API](https://github.com/nodemcu/nodemcu-firmware/wiki/nodemcu_api_en)
+5. To work with lua, you enter commands line by line. Here are some [examples](https://github.com/nodemcu/nodemcu-firmware/blob/master/README.md), and the [API](https://github.com/nodemcu/nodemcu-firmware/wiki/nodemcu_api_en)  
+Some notes:  
+* HIGH is 3.3v, LOW is .25v
