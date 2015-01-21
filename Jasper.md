@@ -1,0 +1,26 @@
+**Summary**
+
+Jasper is open source voice recognition software that can be viewed in its entirety at https://github.com/jasperproject.  The Jasper software will be used for voice recognition software for the base station for this project.  Jasper is written in python 2.7 and therefore python 2.7 is required, but fear not for the jasper documentation is brilliant and explains every step on how to successfully install and use Jasper.  The documentation can be found at http://jasperproject.github.io/documentation/ read through it and gain a good knowledge of how jasper works, it will help I promise.  In short summary and for the purposes of this project Jasper works using modules.  Jasper passively listens for its name, jasper, and once it detects its name it runs the mic.activeListen() function.  This function listens to the Users inputs and then checks the input against keywords in all the modules.  The module whose keywords match those of the user is that run and the action is carried out. In order to further enhance the abilities of Jasper, thanks to its open sourceness, we have written several of our own modules all found on our github.  In the Modules section of this page you will find an explanation of how all these modules work. 
+
+
+**Modules**
+
+AskWolf.py: This module is what gives Jasper its big brains.  The AskWolf module use's user input to communicate with the Wolfram Alpha API in order to find answers on millions of questions. Below I'll explain how the code works. 
+
+
+    import re
+    import urllib2
+    appid = "******-**********"
+
+    WORDS = ["I", "HAVE", "A" "QUESTION"]
+
+    def isValid(text):
+        """
+            Returns True if the input is related to the meaning of life.
+            Arguments:
+            text -- user-input, typically transcribed speech
+        """
+        return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))
+
+
+
