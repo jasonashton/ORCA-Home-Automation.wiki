@@ -22,5 +22,4 @@ AskWolf.py: This module is what gives Jasper its big brains.  The AskWolf module
         """
         return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))
 
-
-
+Let's start with the imports, "import re" is responsible for the return functions and the "import urllib2" is responsible for the work we do with accsessing the Wolfram Alpha API.  We'll see these come into play later. Next is the "appid = "******-**********"", this the app id Wolfram Alpha requires in order to use there API, directions on how to obtain one are here http://products.wolframalpha.com/api/ plans are to incorporate this into the profile.yml of jasper (if you don't know what is, go check it out in jasper documentation.)
