@@ -5,7 +5,7 @@ Jasper is an open source voice recognition software that can be viewed in its en
 
 **Modules**
 
-_AskWolf.py:_ This module is what gives Jasper its big brains.  The AskWolf module use's user input to communicate with the Wolfram Alpha API in order to find answers on millions of questions. Below I'll explain how the code works. 
+_AskWolf.py:_ This module is what gives Jasper its big brains.  The AskWolf module uses user input to communicate with the Wolfram Alpha API in order to find answers to millions of questions. Below is an explanation of the module.
 
 
     import re
