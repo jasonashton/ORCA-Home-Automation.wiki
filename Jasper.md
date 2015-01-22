@@ -26,4 +26,4 @@ Let's start with the imports.
 `"import re"`
 This is responsible for the return functions 
     `"import urllib2"`
-This is responsible for the work we do with accsessing the Wolfram Alpha API.  We'll see these come into play later. Next is the "appid = "******-**********"", this the app id Wolfram Alpha requires in order to use there API, directions on how to obtain one are here http://products.wolframalpha.com/api/ plans are to incorporate this into the profile.yml of jasper (if you don't know what is, go check it out in jasper documentation.)
+This is responsible for the work we do with accsessing the Wolfram Alpha API.  We'll see these come into play later. Next is the `appid = "******-**********"`, this the app id Wolfram Alpha requires in order to use there API, directions on how to obtain one are here http://products.wolframalpha.com/api/ plans are to incorporate this into the profile.yml of jasper (if you don't know what is, go check it out in jasper documentation.)
