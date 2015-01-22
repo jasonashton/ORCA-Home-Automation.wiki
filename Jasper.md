@@ -40,6 +40,6 @@ Once we have the keywords next is the first function of the program.
 `def isValid(text):`  
 The AskWolf module will use this function to check if the keywords match this module, the argument "text" is the input the mic gathered from the users input.  
   
-Within the isValid function the return bool is found.
+Within the isValid function the return bool is found.  
 ` return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))`  
 this checks if the user input from the mic matches the string "I have a question".  If it does match than jasper now knows to use this module.  
