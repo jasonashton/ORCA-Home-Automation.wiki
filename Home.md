@@ -1,1 +1,1 @@
-Welcome to the HomeAutomationProject wiki!
+Welcome to the ORCA wiki! Here you will find all the information we have as to how to use ORCA yourself!
