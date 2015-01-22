@@ -40,10 +40,10 @@ The AskWolf module will use this function to check if the keywords match this mo
 ` return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))`  
 This checks if the user input from the mic matches the string "I have a question".  If it does match than jasper now knows to use this module.  
 
-`def getresponse(question, mic): #this sends the question to the server and retrieves a response
-	mic.say("requesting an answer.")
-	Input = question.replace(" ", "%20") # urlencoding works better
-	url = ("http://api.wolframalpha.com/v2/query?appid=%s&input=%s&format=plaintext&podindex=2" %(appid, Input))
-	response = urllib2.urlopen(url)
-	mic.say("recieved an answer")
-	getanswer(response, mic)`
+    def getresponse(question, mic): #this sends the question to the server and retrieves a response
+     mic.say("requesting an answer.")
+     Input = question.replace(" ", "%20") # urlencoding works better
+     url = ("http://api.wolframalpha.com/v2/query?appid=%s&input=%s&format=plaintext&podindex=2" %(appid, Input))
+     response = urllib2.urlopen(url)
+     mic.say("recieved an answer")
+     getanswer(response, mic)`
