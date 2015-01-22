@@ -21,18 +21,16 @@ _AskWolf.py:_ This module is what gives Jasper its big brains.  The AskWolf modu
             text -- user-input, typically transcribed speech
         """
         return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))
-
-Let's start with the imports.  
+  
 `"import re"`  
 This is responsible for the return functions  
 `"import urllib2"`  
-This is responsible for the work we do with accsessing the Wolfram Alpha API.  We'll see these come into play later.  
+This is responsible for accessing the Wolfram Alpha API.   
   
-Next is the  
+  
 `appid = "******-**********"`  
-this the app id Wolfram Alpha requires in order to use there API, directions on how to obtain one are here http://products.wolframalpha.com/api/ plans are to incorporate this into the profile.yml of jasper (if you don't know what is, go check it out in jasper documentation.)  
-  
-Moving on we come to the keywords.  
+this is the app id Wolfram Alpha requires in order to use their API, directions on how to obtain one are here, http://products.wolframalpha.com/api/ plans are to incorporate this into the profile.yml of jasper (if you don't know what is, go check it out in jasper documentation.)  
+    
 `WORDS = ["I", "HAVE", "A" "QUESTION"]`  
 The variable `WORDS` is set equal to any of the keywords the jasper needs to recognize for jasper to know which module to run.  So in this case when jasper hears the words "I" "have" "a" "question" it will know this may be the module the user is requesting.  
   
