@@ -22,7 +22,7 @@ AskWolf.py: This module is what gives Jasper its big brains.  The AskWolf module
         """
         return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))
 
-Let's start with the imports. 
+Let's start with the imports.  
 `"import re"`
 This is responsible for the return functions 
     `"import urllib2"`
