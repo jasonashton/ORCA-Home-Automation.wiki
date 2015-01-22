@@ -42,9 +42,9 @@ This checks if the user input from the mic matches the string "I have a question
 
 `def getresponse(question, mic): #this sends the question to the server and retrieves a response
 
-	mic.say("requesting an answer.")
-	Input = question.replace(" ", "%20") # urlencoding works better
-	url = ("http://api.wolframalpha.com/v2/query?appid=%s&input=%s&format=plaintext&podindex=2" %(appid, Input))
-	response = urllib2.urlopen(url)
-	mic.say("recieved an answer")
-	getanswer(response, mic)`
+    mic.say("requesting an answer.")
+    Input = question.replace(" ", "%20") # urlencoding works better
+    url = ("http://api.wolframalpha.com/v2/query?appid=%s&input=%s&format=plaintext&podindex=2" %(appid, Input))
+    response = urllib2.urlopen(url)
+    mic.say("recieved an answer")
+    getanswer(response, mic)`
