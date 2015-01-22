@@ -37,7 +37,7 @@ Moving on we come to the keywords.
 The variable `WORDS` is set equal to any of the keywords the jasper needs to recognize for jasper to know which module to run.  So in this case when jasper hears the words "I" "have" "a" "question" it will know this may be the module the user is requesting.  
   
 Once we have the keywords next is the first function of the program.  
-`def isValid(text):`
+`def isValid(text):`  
 The AskWolf module will use this function to check if the keywords match this module, the argument "text" is the input the mic gathered from the users input.  
   
 Within the isValid function the return bool is found.
