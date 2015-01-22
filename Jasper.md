@@ -38,4 +38,4 @@ The variable `WORDS` is set equal to any of the keywords Jasper needs to recogni
 The AskWolf module will use this function to check if the keywords match this module, the argument "text" is the input the mic gathered from the users input.  
     
 ` return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))`  
-this checks if the user input from the mic matches the string "I have a question".  If it does match than jasper now knows to use this module.  
+This checks if the user input from the mic matches the string "I have a question".  If it does match than jasper now knows to use this module.  
