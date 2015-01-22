@@ -32,12 +32,10 @@ This is responsible for accessing the Wolfram Alpha API.
 this is the app id Wolfram Alpha requires in order to use their API, directions on how to obtain one are here, http://products.wolframalpha.com/api/ plans are to incorporate this into the profile.yml of jasper (if you don't know what is, go check it out in jasper documentation.)  
     
 `WORDS = ["I", "HAVE", "A" "QUESTION"]`  
-The variable `WORDS` is set equal to any of the keywords the jasper needs to recognize for jasper to know which module to run.  So in this case when jasper hears the words "I" "have" "a" "question" it will know this may be the module the user is requesting.  
-  
-Once we have the keywords next is the first function of the program.  
+The variable `WORDS` is set equal to any of the keywords Jasper needs to recognize to determine which module to run.  In this case when jasper hears the words "I" "HAVE" "A" "QUESTION" the program will know this may be the module the user is requesting.  
+    
 `def isValid(text):`  
 The AskWolf module will use this function to check if the keywords match this module, the argument "text" is the input the mic gathered from the users input.  
-  
-Within the isValid function the return bool is found.  
+    
 ` return bool(re.search(r'\bi have a question\b', text, re.IGNORECASE))`  
 this checks if the user input from the mic matches the string "I have a question".  If it does match than jasper now knows to use this module.  
