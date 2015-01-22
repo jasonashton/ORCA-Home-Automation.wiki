@@ -46,4 +46,5 @@ This checks if the user input from the mic matches the string "I have a question
            url = ("http://api.wolframalpha.com/v2/query?appid=%s&input=%s&format=plaintext&podindex=2" %(appid, Input))
            response = urllib2.urlopen(url)
            mic.say("recieved an answer")
-           getanswer(response, mic)`
+           getanswer(response, mic)`  
+Above is the function called "getresponse".  This function will send the question the user asked to the Wolfram Alpha API and get a response that contains the answer. 
