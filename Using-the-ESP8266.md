@@ -8,4 +8,5 @@ To work with the ESP8266-01, here are the steps I had to take:
 7. You can use luatool to upload code. Here is an example `python luatool-master/luatool/luatool.py --port /dev/ttyUSB0 --src telnet.lua --dest telnet.lua`  
 8. Use screen to connect to serial `screen /dev/ttyUSB0 9600` then to quit `ctrl-a` then `\`  
 Some notes:  
-* HIGH is 3.3v, LOW is .25v
+* HIGH is 3.3v, LOW is .25v  
+* main.py [-r ROOM] [-d DEV] [-s STATUS]
